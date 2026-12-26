@@ -5,7 +5,7 @@
 Sorts BBC articles into business, entertainment, politics, sport or tech, and compares a simple model with
 recurrent neural networks on the same data.
 
-![News classifier app](docs/app.png)
+![Classifying a sport, a business and a technology article](docs/demo.gif)
 
 ## Results
 
